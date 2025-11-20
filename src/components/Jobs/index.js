@@ -142,7 +142,6 @@ class Jobs extends Component {
           <div className="not-found">
             <img
               src="https://assets.ccbp.in/frontend/react-js/no-jobs-img.png"
-              
               alt="no jobs"
             />
             <h1>No Jobs Found</h1>

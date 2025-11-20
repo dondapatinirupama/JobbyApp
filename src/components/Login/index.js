@@ -36,9 +36,8 @@ class Login extends Component {
       Cookies.set('jwt_token', jwtToken, {expires: 30})
       const {history} = this.props
       const token = Cookies.get('jwt_token')
-      if (token !== undefined) {
-        history.replace('/')
-      }
+
+      history.replace('/')
     } else {
       this.setState({
         error: data.error_msg,
