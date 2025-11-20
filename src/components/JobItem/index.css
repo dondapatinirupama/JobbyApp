@@ -1,0 +1,53 @@
+.route-link {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.job-item {
+  background-color: #7e858e;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border: 0px solid;
+  border-radius: 15px;
+}
+
+.job-profile {
+  display: flex;
+}
+
+.company-logo {
+  width: 50px;
+  height: 50px;
+  align-self: center;
+}
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  margin-left: 10px;
+}
+
+.rating {
+  display: flex;
+}
+
+.star {
+  color: #fbbf24;
+  margin-right: 5px;
+}
+
+.details {
+  display: flex;
+  justify-content: space-between;
+}
+
+.location-employement {
+  display: flex;
+}
+
+.rating{
+  margin: 0px;
+}

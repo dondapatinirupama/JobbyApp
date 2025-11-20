@@ -1,0 +1,59 @@
+.menu-container {
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  align-items: flex-start;
+  color: #ffffff;
+  width: 700px;
+}
+
+.profile-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-size: cover;
+  border: 0px solid;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+
+  padding: 15px;
+}
+
+.profile-image {
+  width: 50px;
+  height: 50px;
+}
+
+.profile-header {
+  color: #b6c5ff;
+  font-size: 26px;
+  font-weight: 500;
+  margin: 0px;
+}
+
+.failure-view {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.retry {
+  background-color: #6366f1;
+  padding: 10px;
+  border: 0px solid;
+  color: #f1f5f9;
+  border-radius: 10px;
+}
+
+hr {
+  width: 100%;
+  color: #ffffff;
+}
+
+.employment-list {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: flex-start;
+}

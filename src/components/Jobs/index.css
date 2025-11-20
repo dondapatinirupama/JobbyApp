@@ -1,0 +1,48 @@
+.job-Main-container {
+  background-color: #000000;
+  display: flex;
+  padding: 25px;
+}
+
+.job-container {
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  color: #ffffff;
+}
+
+.input-container {
+  display: flex;
+  background-color: transparent;
+  border: 1px solid #64748b;
+  border-radius: 10px;
+  width: 400px;
+}
+
+.input-bar {
+  outline: none;
+  background-color: transparent;
+  padding: 10px;
+  color: #ffffff;
+  width: 380px;
+}
+
+.search-button {
+  border: 0px solid;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: transparent;
+  color: #ffffff;
+}
+
+.not-found {
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+}
+.job-list-container{
+  list-style-type: none;
+}
+

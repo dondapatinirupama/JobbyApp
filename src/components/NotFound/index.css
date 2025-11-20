@@ -1,0 +1,15 @@
+.not-found-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #272727;
+  color:#ffffff;
+  height:100vh;
+}
+
+.not-found-image {
+  width: 200px;
+  height: 350px;
+  margin-bottom: 10px;
+}
